@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Start Screen -->
+<div id="startScreen">
+
+<h1>QuizMaster</h1>
+
+<h3 id="highScore">
+High Score : 0
+</h3>
+
+<h3 id="streakText">
+🔥 Streak : 0
+</h3>
+
+<select id="category">
+
+<option value="GK">
+General Knowledge
+</option>
+
+<option value="Science">
+Science
+</option>
+
+<option value="Sports">
+Sports
+</option>
+
+<option value="Cricket">
+Cricket
+</option>
+
+</select>
+
+
+<select id="difficulty">
+
+<option value="easy">
+Easy
+</option>
+
+<option value="medium">
+Medium
+</option>
+
+<option value="hard">
+Hard
+</option>
+
+</select>
+
+
+<input
+type="text"
+id="userName"
+placeholder="👤 Enter your name">
+
+
+<button id="startBtn">
+
+Start Quiz
+
+</button>
+
+</div>
+    <!-- Quiz Screen -->
+    <div class="quiz-screen hidden" id="quizScreen">
+
+        <div class="top-bar">
+
+            <span id="questionCount">
+                Question 1/5
+            </span>
+
+            <span id="timer">
+                30s
+            </span>
+
+        </div>
+
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <h2 id="question">
+            Question appears here
+        </h2>
+
+        <div id="options">
+  
+        </div>
+
+        <button id="nextBtn">
+            Next
+        </button>
+
+    </div>
+
+    <!-- Result Screen -->
+   <div id="resultScreen" class="hidden">
+
+<h2>Quiz Completed</h2>
+
+<p id="scoreText"></p>
+
+<h3>🏅 Achievements</h3>
+
+<div id="badgeBox"></div>
+
+<button id="certificateBtn">
+
+📄 View Certificate
+
+</button>
+
+<div id="certificate"
+class="hidden">
+
+</div>
+
+<button id="restartBtn">
+
+Restart Quiz
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+<!-- sound effect -->
+
+<audio id="correctSound" src="correct.wav"></audio>
+
+<audio id="wrongSound" src="wrong.wav"></audio>
+
+<audio id="finishSound" src="finished.wav"></audio>
+
+<script src="questions.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
